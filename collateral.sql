@@ -32,7 +32,7 @@ INSERT INTO collateral_appraisal VALUES
 ('APP-015', 'Joseph Anderson', 'Vehicle', 24000, '2026-07-12', '1st Lien', 'Excellent'),
 ('APP-016', 'Jessica Thomas', 'Residential Property', 687500, '2026-07-16', '1st Lien', 'Fair'),
 ('APP-017', 'Thomas Taylor', 'Unsecured', NULL, NULL, 'N/A', 'N/A'),
-('APP-018', 'Sarah Moore', 'Commercial/Equipment', 769231, '2026-01-27', '1st Lien', 'Fair'),
+('APP-018', 'Sarah Moore', 'Commercial/Equipment', 769231, '2026-07-25', '1st Lien', 'Fair'),
 ('APP-019', 'Christopher Jackson', 'Vehicle', 68421, '2026-07-12', '1st Lien', 'Excellent'),
 ('APP-020', 'Karen Martin', 'Residential Property', 447059, '2026-07-16', '1st Lien', 'Good'),
 ('APP-021', 'Daniel Lee', 'Residential Property', 455556, '2026-03-17', '1st Lien', 'Good'),
