@@ -19,7 +19,7 @@ CREATE TABLE applicant_linkage (
 -- Co-borrower / Guarantor) is normal and must NOT be flagged as fraud.
 
 INSERT INTO applicant_linkage VALUES
-('APP-001', 'James Smith', 'BRU-100137', 'ADDR-5C1D40', 'APP-016', 'Spouse', '', 0, 10),
+('APP-001', 'James Smith', 'BRU-100137', 'ADDR-5C1D401', 'None', 'Spouse', '', 0, 10),
 ('APP-002', 'Mary Johnson', 'BRU-100274', 'ADDR-99E7D1', '', 'None', '', 2, 3),
 ('APP-003', 'John Williams', 'BRU-100411', 'ADDR-7F3A9C', 'APP-008', 'None', 'GTR-9902', 2, 3),
 ('APP-004', 'Patricia Brown', 'BRU-100548', 'ADDR-A86E86', '', 'None', '', 0, 16),
